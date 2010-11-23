@@ -11,3 +11,9 @@ Make OpenVBX stable on all linux based hosting environments.
 
 **Agenda**
 
+**Prereqs**
+
+* Prioritize issues in [[https://github.com/twilio/OpenVBX/issues]]
+* Testing plan
+* Reporting guidelines
+* Patch contribution guidelines
