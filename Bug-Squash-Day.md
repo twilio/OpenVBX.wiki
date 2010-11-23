@@ -1,7 +1,7 @@
 # Bug Squash Day (early December 2010)
 ## 24 hours of bug crushing
 
-** Objective:
+**Objective**
 Make OpenVBX stable on all linux based hosting environments.
 
 **Agenda**
