@@ -8,6 +8,7 @@ Make OpenVBX stable on all linux based hosting environments.
 
 * Adam Ballai 
 * John Britton
+* Jason Corwin
 
 **Agenda**
 
