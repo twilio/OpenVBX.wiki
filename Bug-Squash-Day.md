@@ -18,3 +18,8 @@ Make OpenVBX stable on all linux based hosting environments.
 * Testing plan
 * Reporting guidelines
 * Patch contribution guidelines
+* Testing Environments 
+** godaddy
+** 1and1
+** hostgator
+** (add one you want to stabilize)
