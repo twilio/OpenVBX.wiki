@@ -22,4 +22,5 @@ Make OpenVBX stable on all linux based hosting environments.
     * godaddy
     * 1and1
     * hostgator
+    * rackspace
     * (add one you want to stabilize)
