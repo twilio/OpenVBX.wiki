@@ -1,5 +1,6 @@
-# Bug Squash Day (early December 2010)
+# Bug Squash Day (December 10th 2010)
 ## 24 hours of bug crushing
+## Office hours between 8am-5pm (PST) at Twilio HQ
 
 **Objective**
 Make OpenVBX stable on all linux based hosting environments.
