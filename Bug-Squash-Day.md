@@ -3,7 +3,7 @@
 ## Office hours between 8am-5pm (PST) at Twilio HQ
 
 
-h2. Objective
+## Objective
 Make OpenVBX stable on all linux based hosting environments.
 
 **Who's involved**
