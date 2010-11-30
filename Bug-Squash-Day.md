@@ -2,7 +2,8 @@
 ## 24 hours of bug crushing
 ## Office hours between 8am-5pm (PST) at Twilio HQ
 
-**Objective**
+
+h2. Objective
 Make OpenVBX stable on all linux based hosting environments.
 
 **Who's involved**
