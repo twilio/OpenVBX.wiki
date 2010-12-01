@@ -4,7 +4,9 @@
 
 
 ## Objective
-Make OpenVBX stable on all linux based hosting environments.
+Make OpenVBX stable on all linux based hosting environments.  
+
+Is this for SquashDay issues only or is it also "FeatureDay"?
 
 **Who's involved**
 
@@ -14,6 +16,7 @@ Make OpenVBX stable on all linux based hosting environments.
 * Andrew Watson
 
 **Agenda**
+
 
 **Prereqs**
 
