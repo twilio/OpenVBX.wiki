@@ -1,4 +1,4 @@
-# Plugin: Outbound Flows
+# Plugin Outbound Flows
 Hosted at: [[http://github.com/chadsmith/OpenVBX-Plugin-Outbound]]
 
 ## Description
