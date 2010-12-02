@@ -1,4 +1,4 @@
-# Plugin : Development
+# Plugins : Development
 
 This page is going to morph as more info gets added.
 
