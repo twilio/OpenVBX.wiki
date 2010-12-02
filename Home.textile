@@ -10,3 +10,5 @@ h2. Upcoming Releases
 h2. Upcoming Events
  * [[Bug Squash Day 2010|https://github.com/twilio/OpenVBX/wiki/Bug-Squash-Day]]
 
+h2. Plugins
+* [[Plugins]] Main Index page jumps to a separate page for every OpenVBX plugin. Exchange notes with other users and developers. 
