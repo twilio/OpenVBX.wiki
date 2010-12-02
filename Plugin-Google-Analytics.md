@@ -1,4 +1,4 @@
-# Plugin: Google Analytics
+# Plugin Google Analytics
 Hosted at: [[http://github.com/chadsmith/OpenVBX-Plugin-Analytics]]
 
 ## Description
