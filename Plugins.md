@@ -13,10 +13,27 @@ These pages are for plugin developers as well as users, and everyone is encourag
 ## Plugin pages
 
 * [[Plugin MyCaption Transcriptions]] Now you can get your voicemails transcribed securely by human operators for a dramatic increase in quality!
+* [[Plugin Outbound Flows]] Lets you call out with a flow or send messages to someone else from a flow.
+* [[Plugin Google Analytics]] Track the current activity in the flow in Google Analytics.
+* [[Plugin Subscriptions]] OpenVBX Subscriptions plugin adds text message marketing and auto-dialing to OpenVBX. Create opt-in subscription lists to send text updates or automated phone calls using any OpenVBX flow.
+* [[Plugin Automatic Upgrade]] One click updates for OpenVBX.
+* [[Plugin Polls]] Allows for phone and text message polling.
+* [[Plugin Cookies]] Store, retrieve, and check a caller's cookies.
+
+**TO DO** Add a **lot** more plugins here.
 
 ## Creating a new plugin page
 
-To create a new plugin page, create a new page with title "Plugin Name Of Plugin". Copy the source from any other plugin page and it as a template. Replace the details as required. After saving the page, come back to this page and add it to the index above. Note how the links are made using brackets.
+1. Create a new page with title "Plugin The Name". (Do not repeat the word plugin, as in "Plugin Great Plugin".)
+2. Copy the source from any other plugin page and paste it as a template.
+3. Replace the details as required.
+    * Title should be same as title "Plugin The Name"
+    * Set the link to where the software can be downloaded.
+    * Change the description.
+    * Change the author
+    * Remove everything else except section headings.
+4. Go into Preview mode and check your work. (Mouse over links to verify accuracy.)
+5. After saving the page, come back to this page and add it to the index above. Note how the links are made using brackets.
 
 ## Updating plugin pages
 
