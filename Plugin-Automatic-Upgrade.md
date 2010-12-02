@@ -1,4 +1,4 @@
-# Plugin: Automatic Upgrade
+# Plugin Automatic Upgrade
 Hosted at: [[http://github.com/chadsmith/OpenVBX-Automatic-Upgrade]]
 
 ## Description
