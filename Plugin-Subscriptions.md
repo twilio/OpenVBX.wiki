@@ -1,4 +1,4 @@
-# Plugin: Subscriptions
+# Plugin Subscriptions
 Hosted at: [[http://github.com/chadsmith/OpenVBX-Plugin-Subscriptions]]
 
 ## Description
