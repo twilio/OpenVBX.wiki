@@ -1,4 +1,4 @@
-# OpenVBX Plugins - Main Index
+# Plugins : Main Index
 
 This page links to OpenVBX plugin pages for discussion of specific issues, FAQs, non-bug requests and ideas.
 The purpose of this chain of wiki pages is to provide a common, focused resource where developers and users can discuss, create, and improve OpenVBX plugins.
