@@ -1,4 +1,4 @@
-# Plugin: MyCaption Transcriptions
+# Plugin MyCaption Transcriptions
 Hosted at: [[http://github.com/andrewwatson/MyCaption-VBX-Plugin]]
 
 ## Description
