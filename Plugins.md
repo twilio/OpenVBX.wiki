@@ -12,13 +12,26 @@ These pages are for plugin developers as well as users, and everyone is encourag
 
 ## Plugin pages
 
-* [[Plugin MyCaption Transcriptions]] Now you can get your voicemails transcribed securely by human operators for a dramatic increase in quality!
-* [[Plugin Outbound Flows]] Lets you call out with a flow or send messages to someone else from a flow.
-* [[Plugin Google Analytics]] Track the current activity in the flow in Google Analytics.
-* [[Plugin Subscriptions]] OpenVBX Subscriptions plugin adds text message marketing and auto-dialing to OpenVBX. Create opt-in subscription lists to send text updates or automated phone calls using any OpenVBX flow.
+* [[Plug A/B Split]] Make a simple coin toss app or combine it with the transfer plugin for even more randomized awesomeness.
 * [[Plugin Automatic Upgrade]] One click updates for OpenVBX.
-* [[Plugin Polls]] Allows for phone and text message polling.
+* [[Plugin Caller ID Routing]] Route your inbound SMS messages or phone calls based on the caller ID of the incoming message/call.
+* [[Plugin Click to Flow]] Allows a traditional 'click-to-call' form to initiate a call flow. No intermediate code is needed to call the POSTed number and connect it to any given flow. Currently it requires modified OpenVBX source, until unauthenticated plugin requests are supported in the official release. (proof-of-concept)
 * [[Plugin Cookies]] Store, retrieve, and check a caller's cookies.
+* [[Plugin DopplrVBX]] A suite of applets for the smart traveller's phone system.
+* [[Plugin FourSquare]] These plugins allow you to control the routing of your call flow based on FourSquare Checkins. You can filter according to Venue ID or Category.
+* [[Plugin Google Analytics]] Track the current activity in the flow in Google Analytics.
+* [[Plugin Highrise Callflow]] Redirect incoming calls based on if they are in Highrise or not.
+* [[Plugin Import / Export Flows]] Allows you to quickly import and export your flows.
+* [[Plugin MyCaption Transcriptions]] Now you can get your voicemails transcribed securely by human operators for a dramatic increase in quality!
+* [[Plugin Notifo]] Allows you to send Notifo messages to your VBX users as part of call flow.
+* [[Plugin Outbound Flows]] Lets you call out with a flow or send messages to someone else from a flow.
+* [[Plugin Polls]] Allows for phone and text message polling.
+* [[Plugin Subscriptions]] OpenVBX Subscriptions plugin adds text message marketing and auto-dialing to OpenVBX. Create opt-in subscription lists to send text updates or automated phone calls using any OpenVBX flow.
+* [[Plugin Transfer]] An applet plugin for OpenVBX that continues the flow by starting another flow or redirecting to the URL of another Twilio app.
+* [[Plugin Twitter]] Say or reply with the most recent tweet of the specified user.
+* [[Plugin User Directory]] Allows a caller to search for users by dialing a few letters of the user's name. Once a user is selected the applet acts very much like the standard dial applet.
+* [[Plugin VoiceCloud]] Allows you to use the VoiceCloud family of transcription services to get high quality voicemail transcriptions
+* [[Plugin Zendesk]] Zendesk tickets will automatically create a ticket for incoming calls to OpenVBX.
 
 **TO DO** Add a **lot** more plugins here.
 
