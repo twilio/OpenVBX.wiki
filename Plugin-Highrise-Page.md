@@ -7,7 +7,7 @@ When this page is open, it will notify you in real-time of incoming calls to you
 More info: This plugin will scan for any incoming calls to the current user OpenVBX phone. In the page, it will pop up the caller id of the person calling if they are already in Highrise. Otherwise a new contact is created in Highrise.
 
 ## How this can be used
-Three related Highrise plugins: [[Plugin Highrise Voicemail]], [[Plugin Highrise Dial]], [[Plugin Highrise Page]]
+Four related Highrise plugins: [[Plugin Highrise Callflow]], [[Plugin Highrise Voicemail]], [[Plugin Highrise Dial]], [[Plugin Highrise Page]]
 
 ## Issues, Quirks, and Problems
 x
