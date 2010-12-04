@@ -9,9 +9,9 @@ Hosted at: [[http://github.com/thevinci/HighriseDial-VBX]]
 * This will redirect incoming callers to OpenVBX users and will save the conversation in Highrise for known contacts.
 
 ## How this can be used
-See [[Video||http://static0.twilio.com/gallery/apps/Highrise-Voicemail-for-OpenVBX]] and other info.
+Four related Highrise plugins: [[Plugin Highrise Callflow]], [[Plugin Highrise Voicemail]], [[Plugin Highrise Dial]], [[Plugin Highrise Page]]
 
-Three related Highrise plugins: [[Plugin Highrise Voicemail]], [[Plugin Highrise Dial]], [[Plugin Highrise Page]]
+See [[Video||http://static0.twilio.com/gallery/apps/Highrise-Voicemail-for-OpenVBX]] and other info.
 
 ## Issues, Quirks, and Problems
 x
