@@ -13,8 +13,7 @@ x
 ## Enhancement Ideas and Requests
 x
 ## Open Questions
-* Any way to put data into the query string? (TG)
-
+x
 ## Closed Questions
 x
 ## Comments, Reviews, and Kudos
