@@ -1,4 +1,8 @@
-# Bug Squash Day (December 10th 2010)
+# Bug Squash Day 2010
+When: 10 December 2010 8A-5P PST
+Where: Online and IRL
+
+We're going to spend a day hacking on OpenVBX with a focus toward resolving common issues. Join us to help out with bug squashing, enhancements, or plugin development.
 
 ## Online
 join #twilio on [irc.freenode.net](irc://irc.freenode.net)
@@ -9,8 +13,6 @@ Twilio HQ
 Third Floor  
 San Francisco, CA 94105  
 [RSVP](http://openvbxbugsquashday.eventbrite.com/)
-
-## Office hours between 8am-5pm (PST) at Twilio HQ
 
 ## Objective
 Make OpenVBX stable on all linux based hosting environments.  
