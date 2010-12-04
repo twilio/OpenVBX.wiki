@@ -13,9 +13,11 @@ These pages are for plugin developers as well as users, and everyone is encourag
 ## Plugin pages
 
 * [[Plug A/B Split]] Make a simple coin toss app or combine it with the transfer plugin for even more randomized awesomeness.
+* [[Plugin ActiveCollab]] Allows you to save voice tickets for specific ActiveCollab project.
 * [[Plugin Address Book]] Address Book for VBX. Allows you to be able to make calls and send SMS.
 * [[Plugin Automatic Upgrade]] One click updates for OpenVBX.
-* [[Plugin Call log]] Basic call log for OpenVBX.
+* [[Plugin Call log]] Basic call log for OpenVBX shows all calls in and out of a Twilio account.
+* [[Plugin CallerID Filter]] It's like a menu but it acts on the CallerID field instead of user input. (Not yet live, no code available)
 * [[Plugin Caller ID Routing]] Route your inbound SMS messages or phone calls based on the caller ID of the incoming message/call.
 * [[Plugin Chirbit Posting]] Create a phone interface for posting Audio snippets to Chirbit.com.
 * [[Plugin Click to Flow]] Allows a traditional 'click-to-call' form to initiate a call flow. No intermediate code is needed to call the POSTed number and connect it to any given flow. Currently it requires modified OpenVBX source, until unauthenticated plugin requests are supported in the official release. (proof-of-concept)
@@ -23,6 +25,7 @@ These pages are for plugin developers as well as users, and everyone is encourag
 * [[Plugin Curling]] Makes a request to a webserver and reads back the text returned.
 * [[Plugin DopplrVBX]] A suite of applets for the smart traveller's phone system.
 * [[Plugin Expense]] Lets you track your expenses inside of OpenVBX. Included is an applet that you can attach to a phone number which will enable users to text in their cash expenses.
+* [[Plugin FlowSessions]] Helps keep sessions for flows.
 * [[Plugin FourSquare]] These plugins allow you to control the routing of your call flow based on FourSquare Checkins. You can filter according to Venue ID or Category.
 * [[Plugin Google Analytics]] Track the current activity in the flow in Google Analytics.
 * [[Plugin Highrise Callflow]] Redirect incoming calls based on if they are in Highrise or not.
@@ -37,7 +40,10 @@ These pages are for plugin developers as well as users, and everyone is encourag
 * [[Plugin Outbound Flows]] Lets you call out with a flow or send messages to someone else from a flow.
 * [[Plugin Password]] Add passwords to voice flows.
 * [[Plugin Polls]] Allows for phone and text message polling.
+* [[Plugin Restart]] Redirects back to the beginning of a call or SMS flow.
+* [[Plugin Scheduling]] Single scheduling applet for OpenVBX - Allows flow to perform different applets based on time of day and day of week. 
 * [[Plugin Search]] Allows you to search your messages.
+* [[Plugin SimultaneousDial]] Adds a "Simultaneous Dial" applet. This works exactly like the built-in Dial applet (as of this writing), except that group dialing is performed with all members being dialed simultaneously. The first person to pick up "wins" the call.
 * [[Plugin Subscriptions]] OpenVBX Subscriptions plugin adds text message marketing and auto-dialing to OpenVBX. Create opt-in subscription lists to send text updates or automated phone calls using any OpenVBX flow.
 * [[Plugin Transfer]] An applet plugin for OpenVBX that continues the flow by starting another flow or redirecting to the URL of another Twilio app.
 * [[Plugin Twitter]] Say or reply with the most recent tweet of the specified user.
