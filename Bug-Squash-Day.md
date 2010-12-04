@@ -5,19 +5,22 @@
 We're going to spend a day hacking on OpenVBX with a focus toward resolving common issues. Join us to help out with bug squashing, enhancements, or plugin development. We'll start with the [Bug List](https://github.com/twilio/OpenVBX/issues/labels/BugSquashDay2010) and get through as much as we can.
 
 ## Online
+Everyone is welcome to join us online, we'll be idling in IRC all day and projecting the chatroom on a big screen at Twilio HQ. To get involved show up.
+
 join #twilio on [irc.freenode.net](irc://irc.freenode.net)
 
 ## IRL (In Real Life)
+The community is welcome to join us at Twilio HQ, doors open at 8AM, show starts at 10AM. Please [RSVP](http://openvbxbugsquashday.eventbrite.com/) if you'd like to attend.
+
 Twilio HQ  
 501 Folsom Street  
 Third Floor  
 San Francisco, CA 94105  
-[RSVP](http://openvbxbugsquashday.eventbrite.com/)
 
 ## Goals
 Make OpenVBX stable on all linux based hosting environments.  
 
-## Confirmed IRL Attendees
+## Confirmed Participants
 * Adam Ballai 
 * John Britton
 * Jason Corwin
