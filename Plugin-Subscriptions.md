@@ -11,7 +11,9 @@ x
 ## Enhancement Ideas and Requests
 x
 ## Open Questions
-x
+* What do we do with the list after it's created?
+* Can someone provide a complete flow from creation, through updates, then some kind of use, then removal?
+
 ## Closed Questions
 x
 ## Comments, Reviews, and Kudos
