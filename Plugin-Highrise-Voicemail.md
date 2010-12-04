@@ -1,5 +1,5 @@
 # Plugin Highrise Voicemail
-Hosted at: [[http://github.com/thevinci/HighriseDial-VBX]]
+Hosted at: [[http://github.com/thevinci/HighriseVoicemail-VBX]]
 
 ## Description
 *Consolidate various descriptions found for this plugin*
