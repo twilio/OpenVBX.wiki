@@ -15,7 +15,8 @@ x
 ## Closed Questions
 x
 ## Comments, Reviews, and Kudos
-x
+* This plugin is not listed at all on [[OpenVBX.org plugins pages|http://openvbx.org/plugins]]. Can someone at Twilio look at that?
+
 ## To Do
 x
 ## Author
