@@ -21,4 +21,5 @@ x
 x
 ## Author
 This is heavily derived from the built-in Dial applet that comes with OpenVBX. This was developed by Twilio.<br/>
-The rest has been done by: Andrew Sterling Hanenkamp <hanenkamp@cpan.com>
+The rest has been done by: Andrew Sterling Hanenkamp <hanenkamp@cpan.com><br/>
+Also: [[https://github.com/zostay]]
