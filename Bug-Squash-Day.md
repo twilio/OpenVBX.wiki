@@ -3,10 +3,10 @@
 ## Online
 
 ## IRL (In Real Life)
-> Twilio HQ
-> 501 Folsom Street
-> Third Floor
-> San Francisco, CA 94105
+Twilio HQ  
+501 Folsom Street  
+Third Floor  
+San Francisco, CA 94105  
 [RSVP](http://openvbxbugsquashday.eventbrite.com/)
 
 ## Office hours between 8am-5pm (PST) at Twilio HQ
