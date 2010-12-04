@@ -8,7 +8,8 @@ We're going to spend a day hacking on OpenVBX with a focus toward resolving comm
 Everyone is welcome to join us online, we'll be available in IRC all day and projecting the chatroom on a big screen at Twilio HQ. To get involved just show in join #twilio on [irc.freenode.net](irc://irc.freenode.net/twilio).
 
 ## IRL (In Real Life)
-The community is welcome to join us at Twilio HQ, doors open at 8AM, show starts at 10AM. Please [RSVP](http://openvbxbugsquashday.eventbrite.com/) if you'd like to attend.
+Contributors in the SF Bay Area can join us at the Twilio HQ. Doors open at 8AM, show starts at 10AM.
+Please [RSVP](http://openvbxbugsquashday.eventbrite.com/) if you'd like to attend, we will follow up with you via email.
 
 Twilio HQ  
 501 Folsom Street  
