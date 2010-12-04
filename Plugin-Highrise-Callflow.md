@@ -5,7 +5,8 @@ Hosted at: [[http://github.com/thevinci/HighriseCallflow-VBX]]
 Redirect incoming calls based on if they are in Highrise or not.
 
 ## How this can be used
-x
+Four related Highrise plugins: [[Plugin Highrise Callflow]], [[Plugin Highrise Voicemail]], [[Plugin Highrise Dial]], [[Plugin Highrise Page]]
+
 ## Issues, Quirks, and Problems
 x
 ## Enhancement Ideas and Requests
