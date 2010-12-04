@@ -13,6 +13,7 @@ These pages are for plugin developers as well as users, and everyone is encourag
 ## Plugin pages
 
 * [[Plug A/B Split]] Make a simple coin toss app or combine it with the transfer plugin for even more randomized awesomeness.
+* [[Plugin ACD]] ACD Call Management system.
 * [[Plugin ActiveCollab]] Allows you to save voice tickets for specific ActiveCollab project.
 * [[Plugin Address Book]] Address Book for VBX. Allows you to be able to make calls and send SMS.
 * [[Plugin Automatic Upgrade]] One click updates for OpenVBX.
