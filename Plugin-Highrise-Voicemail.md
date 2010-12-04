@@ -11,7 +11,7 @@ Hosted at: [[http://github.com/thevinci/HighriseVoicemail-VBX]]
 ## How this can be used
 Four related Highrise plugins: [[Plugin Highrise Callflow]], [[Plugin Highrise Voicemail]], [[Plugin Highrise Dial]], [[Plugin Highrise Page]]
 
-See [[Video||http://static0.twilio.com/gallery/apps/Highrise-Voicemail-for-OpenVBX]] and other info.
+See [[Video|http://static0.twilio.com/gallery/apps/Highrise-Voicemail-for-OpenVBX]] and other info.
 
 ## Issues, Quirks, and Problems
 x
