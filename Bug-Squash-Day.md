@@ -1,8 +1,10 @@
 # Bug Squash Day 2010
-When: 10 December 2010 8A-5P PST
-Where: Online and IRL
+* When: 10 December 2010 8A-5P PST
+* Where: Online and IRL
 
 We're going to spend a day hacking on OpenVBX with a focus toward resolving common issues. Join us to help out with bug squashing, enhancements, or plugin development.
+
+We've curated a list of bugs to work on, feel free to claim one (or more): https://github.com/twilio/OpenVBX/issues/labels/BugSquashDay2010
 
 ## Online
 join #twilio on [irc.freenode.net](irc://irc.freenode.net)
