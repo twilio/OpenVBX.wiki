@@ -1,6 +1,7 @@
 # Bug Squash Day (December 10th 2010)
 
 ## Online
+#twilio on [irc.freenode.net](irc://irc.freenode.net)
 
 ## IRL (In Real Life)
 Twilio HQ  
