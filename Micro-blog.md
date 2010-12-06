@@ -7,8 +7,8 @@ Please try to keep chatter down and improve the signal to noise ratio. Twitter c
 
 If you'd like to use a desktop client rather than the browser, please see the [[Status.Net Wiki|http://status.net/wiki/Client]].
 
-Of course the next questions are "where is this site?" and "how do I get an invitation?"
-Please be patient as the site is still being configured. But as you can see below, it is fully functional.
-For now, please post comments and questions to the [[GetSatisfaction for OpenVBX thread|http://getsatisfaction.com/openvbx/topics/openvbx_user_developer_microblog_proposal]] on this topic.
+Of course the next questions are **"where is this site?"** and **"how do I get an invitation?"**<br/>
+Please email to hmupw4828k@snkmail.com to request an invitation.<br/>
+You can also post comments and questions to the [[GetSatisfaction for OpenVBX thread|http://getsatisfaction.com/openvbx/topics/openvbx_user_developer_microblog_proposal]] on this topic.
 
 [[http://i198.photobucket.com/albums/aa83/CaptainStarbuck/Screenshots/vbxstatus_screenshot01.png]]
