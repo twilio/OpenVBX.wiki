@@ -23,6 +23,7 @@ These pages are for plugin developers as well as users, and everyone is encourag
 * [[Plugin Chirbit Posting]] Create a phone interface for posting Audio snippets to Chirbit.com.
 * [[Plugin Click to Flow]] Allows a traditional 'click-to-call' form to initiate a call flow. No intermediate code is needed to call the POSTed number and connect it to any given flow. Currently it requires modified OpenVBX source, until unauthenticated plugin requests are supported in the official release. (proof-of-concept)
 * [[Plugin Cookies]] Store, retrieve, and check a caller's cookies.
+* [[Plugin Cpanel]] Lets user to interface with cpanel to check status of servers while in-call or through sms.
 * [[Plugin Curling]] Makes a request to a webserver and reads back the text returned.
 * [[Plugin DopplrVBX]] A suite of applets for the smart traveller's phone system.
 * [[Plugin Expense]] Lets you track your expenses inside of OpenVBX. Included is an applet that you can attach to a phone number which will enable users to text in their cash expenses.
