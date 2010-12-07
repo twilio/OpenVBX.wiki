@@ -21,3 +21,6 @@ Of course you should look at existing plugins for examples.
 **Applets** ... *Add content here with tips on how to get started creating applets.*
 
 **Themes** ... *To start, see [[http://openvbx.org/docs/themes/]]*
+
+##How-To
+[[How To add jQueryUI to a Plugin Page]]
