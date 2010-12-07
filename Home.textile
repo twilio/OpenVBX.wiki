@@ -14,6 +14,7 @@ h2. Plugins
 * [[Plugins]] Main Index page jumps to a separate page for every OpenVBX plugin. Exchange notes with other users and developers. 
 
 h2. Other pages of interest
+* [[How To Do things with OpenVBX|HowTo]] Miscellaneous HowTo tips, may link to other pages.
 * [[Micro-blog]] Information about a Twitter-like micro-blog dedicated to users and developers of OpenVBX and related plugins.
 * [[Links|_pages]] to all pages in this wiki.
 * Developers are encouraged to create their own pages to profile their work. If you are hosting OpenVBX or providing other related services, it can't hurt to create a page for yourself or your business here. It might be a good idea if we create a "Resources" page that links to programmers and value-add vendors who provide installation and development services for OpenVBX. This could become a "go to" place for end-users to find resources.
