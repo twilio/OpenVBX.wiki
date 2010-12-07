@@ -7,7 +7,7 @@ To use the daatepicker, extract `/development-bundle/ui/ui.datepicker.js` to you
 ###Extract the theme(s) needed to your plugin directory.
 To use ui-lightness, extract the contents of `/development-bundle/themes/ui-lightness/` to your plugin directory.
 ###Include the jQuery files.
-Example code:
+In the plugin page script:
 
 ```php
    <?php
