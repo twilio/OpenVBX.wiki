@@ -16,9 +16,12 @@ In the plugin page script:
 
 ###Include the theme using jQuery:
 
-Assuming the plugin name, 'MyPlugin', use this in a file included with `addJS()`.
+There may be a better way that this, but to add the necessary stylesheet, first determine the asset path for the plugin by checking the included jQueryUI script, then append the stylesheet.
 
 ```js
-   $('head').append('<link rel="stylesheet" href="'+OpenVBX.assets
-      +'plugins/MyPlugin/jquery-ui-1.7.3.custom.css" type="text/css" />');
+   //find the correct asset path for the plugin
+   var assetPath = $('script[src*="ui.datepicker.js"]').attr('src').replace('/ui.datepicker.js', '');
+   //add date picker css
+   $('head').append('<link rel="stylesheet" href="'+assetPath+'/jquery-ui-1.7.3.custom.css" type="text/css" />');
+
 ```
