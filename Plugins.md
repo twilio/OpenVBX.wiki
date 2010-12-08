@@ -51,7 +51,6 @@ These pages are for plugin developers as well as users, and everyone is encourag
 * [[Plugin Twitter]] Say or reply with the most recent tweet of the specified user.
 * [[Plugin User Directory]] Allows a caller to search for users by dialing a few letters of the user's name. Once a user is selected the applet acts very much like the standard dial applet.
 * [[Plugin VBX Intelligence]] Framework for real-time display of contextual business intelligence.
-* [[Plugin VoiceCloud]] Allows you to use the VoiceCloud family of transcription services to get high quality voicemail transcriptions
 * [[Plugin Wikipedia]] This adds Wikipedia functionality to your text call flow. Users can now text a phrase to their OpenVBX numbers and the server will text back the results of the phrase..
 * [[Plugin Zendesk]] Zendesk tickets will automatically create a ticket for incoming calls to OpenVBX.
 
