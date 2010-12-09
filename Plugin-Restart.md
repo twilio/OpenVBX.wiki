@@ -7,7 +7,8 @@ Redirects back to the beginning of a call or SMS flow.
 ## How this can be used
 x
 ## Issues, Quirks, and Problems
-x 
+Doesn't seem to work at all. Has anyone had success? (TG)
+
 ## Enhancement Ideas and Requests
 x
 ## Open Questions
