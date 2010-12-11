@@ -1,5 +1,5 @@
 # Plugin Cpanel
-Hosted at: [[http://portal.inithosting.com/]]
+Hosted at: [[https://portal.inithosting.com/cart.php?gid=7]]
 
 ## Description
 Lets user to interface with cpanel to check status of servers while in-call or through sms.
@@ -8,7 +8,7 @@ Lets user to interface with cpanel to check status of servers while in-call or t
 For a hosting company to let clients call in and see the status on a cpanel server.
 
 ## Issues, Quirks, and Problems
-Not released until adding licensing functions.
+x
 ## Enhancement Ideas and Requests
 x
 ## Open Questions
@@ -20,4 +20,4 @@ x
 ## To Do
 Let user write what they want the caller to hear.
 ## Author
-[[http://www.codedninja.com]]
+[[http://www.inithosting.com]]
