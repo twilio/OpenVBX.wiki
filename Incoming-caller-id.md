@@ -4,7 +4,7 @@ The code has not been written, but I can point you to what you need to change. T
 
 In the addDial you need to specify the 'callerId' parameter, like this:
 
-*$dial = $response->addDial(array('action' => current_url(), 'callerId' => 'XXXXXXXXXX'));*
+*$dial = $response->addDial(array('action' => current_url(), 'callerId' => '**XXXXXXXXXX**'));*
 
 where **XXXXXXXXXX** is the callerId you want to use.
 
