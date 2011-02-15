@@ -1,4 +1,4 @@
-h1. Changelog
+# Changelog
 - Implemented OpenVBX 2010 Number Upgrader into standard upgrade system
 - Added support for arbitrary php scripts in upgrade process.
 - Added basic auth support for CGI based installations
