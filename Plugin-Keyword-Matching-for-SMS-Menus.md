@@ -1,5 +1,5 @@
 # Plugin Keyword Matching for SMS Menus
-Hosted at: [[http://github.com/chadsmith/OpenVBX-Automatic-Upgrade]]
+Hosted at: [[https://github.com/chadsmith/OpenVBX-Plugin-Match]]
 
 ## Description
 Slightly more advanced keyword matching for SMS menus. Lets you choose which applet to run when a keyword is matched.
