@@ -11,7 +11,7 @@ In the plugin page script:
 
 ```php
    <?php
-   addJS('ui.datepicker.js');
+   OpenVBX::addJS('ui.datepicker.js');
 ```
 
 ###Include the theme using jQuery:
