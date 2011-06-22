@@ -1,8 +1,6 @@
-**This page should remain private for the time being. Basically, no external links to it, please.**
+**The beginnings of adding support for Microsoft SQL Server.**
 
-So while poking around working on SQL server migration I found a few
-things that are odd and I was wondring if you could take a look at
-them:
+## TODO
 
 1. here it appears that we're calling get_query_messages more than once and I'm not sure why.  
 https://github.com/twilio/OpenVBX/blob/master/OpenVBX/models/vbx_message.php#L370
@@ -14,3 +12,5 @@ https://github.com/twilio/OpenVBX/blob/master/OpenVBX/models/vbx_message.php#L33
 https://github.com/twilio/OpenVBX/blob/master/OpenVBX/libraries/MY_Model.php#L191
 5. There's also places where queries are run repeatedly.  I modified the driver file to log all queries it was asked to execute and it was alarming.  anything we can do to minimize that will help performance
 of the application greatly.
+
+## Done (with how and why)
