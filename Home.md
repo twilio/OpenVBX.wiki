@@ -10,7 +10,7 @@ Add your user contributed docs to this wiki!
 
 ## Repository Layout
 
-OpenVBX development follows the "Git Flow":http://nvie.com/posts/a-successful-git-branching-model/ method.
+OpenVBX development follows the [Git Flow](http://nvie.com/posts/a-successful-git-branching-model/) method.
 
 The branches are set up with specific purposes in mind:
 
