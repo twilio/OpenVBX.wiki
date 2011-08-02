@@ -14,3 +14,5 @@ OpenVBX 1.0
 - Normalized `OpenVBX.home` & `OpenVBX.assets` in site wide JS to NOT have a trailing slash
 - Fixed bug that prohibited the use of OpenVBX with database table prefixes
 - Many bug fixes
+- Updated repository layout to use Git Flow principles
+  - learn more about git-flow here: https://github.com/nvie/gitflow
