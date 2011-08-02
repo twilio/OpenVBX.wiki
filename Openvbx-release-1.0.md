@@ -20,4 +20,4 @@
 ## Known Issues
 
 - Bad behavior if flash is not Installed
-- Flow editor & possible flow failure if date.default timezone is not defined in PHP for the timing Applet
+- Flow editor & possible flow failure if `date.default_timezone` is not defined in PHP for the timing Applet (regression)
