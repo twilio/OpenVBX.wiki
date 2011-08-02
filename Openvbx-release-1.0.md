@@ -11,4 +11,5 @@ OpenVBX 1.0
 - Fixed bug in Dial applet that would cause an infinite dial loop
 - Fixed bug in Menu applet that would cause it not to save and/or damage data
 - Removed iPhone app banner
+- Normalized `OpenVBX.home` & `OpenVBX.assets` in site wide JS to NOT have a trailing slash 
 - Many bug fixes
