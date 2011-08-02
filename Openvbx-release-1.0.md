@@ -1,4 +1,4 @@
-OpenVBX 1.0
+## OpenVBX 1.0
 
 - Twilio Client Support
 - Site now runs in an iFrame to provide persistent call support to Twilio Client calls
@@ -16,3 +16,8 @@ OpenVBX 1.0
 - Many bug fixes
 - Updated repository layout to use Git Flow principles
   - learn more about git-flow here: https://github.com/nvie/gitflow
+
+## Known Issues
+
+- Bad behavior if flash is not Installed
+- Flow editor & possible flow failure if date.default timezone is not defined in PHP for the timing Applet
