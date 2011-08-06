@@ -19,5 +19,5 @@
 
 ## Known Issues
 
-- Bad behavior if flash is not Installed or if a Flash blocker is in use
+- Bad behavior if flash is not Installed or if a Flash blocker is in use (fixed in 1.0.2)
 - Flow editor & possible flow failure if `date.default_timezone` is not defined in PHP for the timing Applet (regression)
