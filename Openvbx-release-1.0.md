@@ -1,3 +1,18 @@
+## OpenVBX 1.0.3
+
+- Fixed infinite subtenant redirect
+
+## OpenVBX 1.0.2
+
+- Fixed bad behavior if flash is not Installed or if a Flash blocker is in use
+- Fixed flow editor & possible flow failure if `date.default_timezone` is not defined in PHP for the timing Applet
+- Fixed issue with handling normal numbers in Dial applet
+- Allow dismissal of the Browser Phone slider in case of an error
+
+## OpenVBX 1.0.1
+
+- Handling browser not having flash or a using a flash-blocker
+
 ## OpenVBX 1.0
 
 - Twilio Client Support
@@ -19,8 +34,5 @@
 
 ## Known Issues
 
-- Bad behavior if flash is not Installed or if a Flash blocker is in use (fixed in 1.0.2)
-- Infinite subtenant redirect (fixed in 1.0.3)
-- Flow editor & possible flow failure if `date.default_timezone` is not defined in PHP for the timing Applet (fixed in 1.0.2)
 - Infinite login redirect on some server/browser combinations
 - Infinite loop on Group dial on some server setups
