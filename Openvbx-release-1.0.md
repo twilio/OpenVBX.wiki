@@ -1,3 +1,16 @@
+## OpenVBX 1.0.4
+
+- changed cookie tracking in dial applet to use the built in CI session instead 
+- fixed issue with browser phone when the client connection takes a while to become ready
+- fixed online status indicator for new users
+- added better messaging during install if server tests do not pass
+- added progress indicator in submit button during upgrade
+- fix double encoding bug with output sanitization
+- fix to properly use `recording_host` if provided
+- fix for OpenVBX running on nginx servers
+- fix to properly persist session data on twiml delivery
+- minor fixes, updates, and JS nicities
+
 ## OpenVBX 1.0.3
 
 - Fixed infinite subtenant redirect
