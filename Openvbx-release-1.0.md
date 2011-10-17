@@ -54,4 +54,3 @@
 ## Known Issues
 
 - Infinite login redirect on some server/browser combinations
-- Infinite loop on Group dial on some server setups
