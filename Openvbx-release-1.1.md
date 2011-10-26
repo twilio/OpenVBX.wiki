@@ -16,7 +16,7 @@
 	- modify internal calls & standard applets to use new library for API calls & TwiML generation
 - updated install, upgrade & welcome JS to abstract out the steps slider
 - updated install routine to detect & use mysqli if available
-- added native sequential="true" attribute to Dial actions
+- added native `sequential="true"` attribute to Dial actions
 - hardened install/upgrade error handling JavaScript
 - showing number names in Twilio numbers list
 	- numbers are named in the Twilio Account portal
