@@ -5,9 +5,9 @@ Add your user contributed docs to this wiki!
 
 ## Changelogs
 
-- [[1.1|http://github.com/twilio/OPenVBX/wiki/OpenVBX-Release-1.1]]
-- [[1.0|https://github.com/twilio/OpenVBX/wiki/OpenVBX-Release-1.0]]
-- [[0.90|https://github.com/twilio/OpenVBX/wiki/OpenVBX-Release-0.90]]
+- [[OpenVBX 1.1|http://github.com/twilio/OPenVBX/wiki/OpenVBX-Release-1.1]]
+- [[OpenVBX 1.0|https://github.com/twilio/OpenVBX/wiki/OpenVBX-Release-1.0]]
+- [[OpenVBX 0.90|https://github.com/twilio/OpenVBX/wiki/OpenVBX-Release-0.90]]
 
 ## Repository Layout
 
