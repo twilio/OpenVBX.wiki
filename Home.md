@@ -11,7 +11,7 @@ Add your user contributed docs to this wiki!
 
 ## Troubleshooting/Common Issues
 
-[[OpenVBX Troubleshooting / Common Issues page]]
+[[OpenVBX Troubleshooting / Common Issues page|OpenVBX-Troubleshooting---Common-Issues]]
 
 ## Repository Layout
 
