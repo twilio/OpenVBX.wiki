@@ -1,5 +1,7 @@
 # Troubleshooting Guide/Common Issues
 
+Below are some of the common known issues with OpenVBX and how to handle them. If the steps below don't help please open a ticket in the [GitHub Issue Tracker](https://github.com/twilio/OpenVBX/issues) or the [GetStatisfaction Forums](http://getstatisfaction.com/openvbx).
+
 ## Cannot Delete Flow
 
 OpenVBX uses HTTP PUT & DELETE in a few places. Some web hosts don't support HTTP PUT & DELETE. If other operations are functioning correctly then this is most likely the issue. We're working on removing this dependency in an upcoming update. Please open a thread on [Get Satisfaction](http://getsatisfaction.com/openvbx) to let us know what web host you are using so that we can keep tabs on where we should expect issues with the current version of OpenVBX.
