@@ -9,6 +9,10 @@ Add your user contributed docs to this wiki!
 - [[OpenVBX 1.0|https://github.com/twilio/OpenVBX/wiki/OpenVBX-Release-1.0]]
 - [[OpenVBX 0.90|https://github.com/twilio/OpenVBX/wiki/OpenVBX-Release-0.90]]
 
+## Troubleshooting/Common Issues
+
+[[OpenVBX Troubleshooting / Common Issues page]]
+
 ## Repository Layout
 
 OpenVBX development follows the [Git Flow](http://nvie.com/posts/a-successful-git-branching-model/) method.
