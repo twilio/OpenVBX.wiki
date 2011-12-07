@@ -52,6 +52,8 @@ This will get the times correctly normalized to your time zone. This is based on
 
 If you get the error 
 
-> "The Phone Client is not available. Please check to make sure that you have Flash installed and that there are no Flash Blocking plugins enabled." and you're running OpenVBX 1.0 - 1.0.4 then you need to upgrade your install to version 1.0.5 or higher.
+> "The Phone Client is not available. Please check to make sure that you have Flash installed and that there are no Flash Blocking plugins enabled." 
+
+and you're running OpenVBX 1.0 - 1.0.4 then you need to upgrade your install to version 1.0.5 or higher.
 
 When OpenVBX initially shipped there were issues that forced a different address for the SSL hosted version of the JS file. That file location has been deprecated and removed.
