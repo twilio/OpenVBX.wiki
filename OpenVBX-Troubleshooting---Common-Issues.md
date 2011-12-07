@@ -46,3 +46,10 @@ And then in `OpenVBX/controllers/details.php` replace lines 343 & 344 with:
 	'last_updated' => date('Y-M-d\TH:i:s+00:00', strtotime($message->updated)),
 
 This will get the times correctly normalized to your time zone. This is based on you running the latest code, 1.1.3, so previous versions may have the above code on different line numbers.
+
+
+## "The Phone Client is not available." on OpenVBX < 1.0.5
+
+If you get the error "The Phone Client is not available. Please check to make sure that you have Flash installed and that there are no Flash Blocking plugins enabled." and you're running OpenVBX 1.0 - 1.0.4 then you need to upgrade your install to version 1.0.5 or higher.
+
+When OpenVBX initially shipped there were issues that forced a different address for the SSL hosted version of the JS file. That file location has been deprecated and removed.
