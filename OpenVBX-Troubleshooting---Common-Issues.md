@@ -29,3 +29,20 @@ Do not worry if the SMS urls are empty. The Browser Phone does not use SMS and t
 This is a communication error with Twilio. Check your Sid & Token in your settings to make sure that they are correct.
 
 Better error messages are being worked on for the 1.2 release.
+
+
+## Message receipt times are incorrect
+
+Unfortunately this is a regression in Version 1.1.x from when the Time Zone picker was introduced. The time is being incorrectly parsed as UTC time so that the time conversion to your local time is off. This can be corrected by manually editing a couple of files.
+
+Edit `OpenVBX/controllers/messages/inbox.php` and replace lines 276 & 277 with the following:
+
+	$date_recorded = date('Y-M-d\TH:i:s+00:00', strtotime($item->created));
+	$date_updated = date('Y-M-d\TH:i:s+00:00', strtotime($item->updated));
+
+And then in `OpenVBX/controllers/details.php` replace lines 343 & 344 with:
+
+	'received_time' => date('Y-M-d\TH:i:s+00:00', strtotime($message->created)),
+	'last_updated' => date('Y-M-d\TH:i:s+00:00', strtotime($message->updated)),
+
+This will get the times correctly normalized to your time zone. This is based on you running the latest code, 1.1.3, so previous versions may have the above code on different line numbers.
