@@ -7,7 +7,7 @@ Add your user contributed docs to this wiki!
 
 - [[OpenVBX 1.1|http://github.com/twilio/OPenVBX/wiki/OpenVBX-Release-1.1]]
 - [[OpenVBX 1.0|https://github.com/twilio/OpenVBX/wiki/OpenVBX-Release-1.0]]
-- [[OpenVBX 0.90|https://github.com/twilio/OpenVBX/wiki/OpenVBX-Release-0.90]]
+- [[OpenVBX 0.9|https://github.com/twilio/OpenVBX/wiki/OpenVBX-Release-0.90]]
 
 ## Troubleshooting/Common Issues
 
