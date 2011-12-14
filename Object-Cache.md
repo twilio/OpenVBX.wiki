@@ -1,5 +1,7 @@
 OpenVBX version 1.2 introduces an Object Caching layer that supports caching data in MySQL, APC & Memcache.
 
+The cache implementation is a Generational Cache. Instead of wiping cache clean when old cache becomes invalid the system instead tracks an incremental value that represents a generation of cache. Each group of cache maintains its own generation marker so that smaller groups of data can be invalidated instead of having to invalidate the entire cache whenever a small piece of data changes.
+
 ## Cache is implemented in two general areas:
 
 ### General Object Cache
