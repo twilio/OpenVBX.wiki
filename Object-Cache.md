@@ -8,7 +8,7 @@ The first is a general object cache for OpenVBX. This layer is for objects used 
 
 This layer has a 3 possible modes:
 
-- **Local** (single page load memory, default). This layer is used when either APC or Memcache is not available. It will simply create an cache for the current page load. While it doesn't provide a drastic increase in performance, it does reduce a few database hits during a single page load.
+- **Memory** (single page load memory, default). This layer is used when either APC or Memcache is not available. It will simply create an cache for the current page load. While it doesn't provide a drastic increase in performance, it does reduce a few database hits during a single page load.
 - **APC**. This layer uses the standard PHP APC library ([http://pecl.php.net/package/apc](http://pecl.php.net/package/apc)). This build was developed and tested using APC installed via PECL.
 - **Memcache**. This layer uses the PECL Memcache library ([http://pecl.php.net/package/memcache](http://pecl.php.net/package/memcache) not the Memcached library though support for both would be easy to add if there's actual demand). Multiple memcache server use is supported via the config file. This build was developed and tested using Memcache installed via PECL.
 
