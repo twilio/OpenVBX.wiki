@@ -2,11 +2,28 @@
 
 Below are some of the common known issues with OpenVBX and how to handle them. If the steps below don't help please open a ticket in the [GitHub Issue Tracker](https://github.com/twilio/OpenVBX/issues) or the [GetStatisfaction Forums](http://getstatisfaction.com/openvbx).
 
+
+## Pages not loading after install or cannot complete the install
+
+If you are experiencing odd behavior during or after the install and you have installed OpenVBX in a subdirectory of your web root you probably need to modify the `.htaccess` file to reflect this setup.
+
+If the root of your OpenVBX directory you will have a file named `.htaccess` (you may need to turn on an option to show hidden files in your FTP application to see this file). In this file is a line that reads:
+
+	# RewriteBase /subdir
+
+Update this line and remove the leading `#` and change the `/subdir` to be the directory name in which you installed OpenVBX, including a leading `/`. It should read like this:
+
+	RewriteBase /your-openvbx-dir
+
+If you make this change and still experience strange issues please open a ticket on the OpenVBX support forums.
+
+
 ## Install Warns That the `.htaccess` File is Missing
 
 This can happen during FTP upload if you can't see hidden files on the host OS or if hidden files are not transferred by the FTP application used.
 
 This is easy to fix: There is a file distributed with OpenVBX named `htaccess_dist` that is a copy of the `.htaccess` file. Copy this file and rename it to `.htaccess` (the leading period is required here) to correct the problem.
+
 
 ## Cannot Delete Flow
 
@@ -24,11 +41,11 @@ Return to the Twilio Account portal and confirm that the Voice Urls for the Open
 Do not worry if the SMS urls are empty. The Browser Phone does not use SMS and these Urls should be left empty.
 
 
-## "Unknown Error: 0"
+## "Unknown Error: 0" in OpenVBX Versions 1.1 and below
 
 This is a communication error with Twilio. Check your Sid & Token in your settings to make sure that they are correct.
 
-Better error messages are being worked on for the 1.2 release.
+Better error messages were released in OpenVBX 1.2
 
 
 ## Message receipt times are incorrect
