@@ -1,6 +1,6 @@
 # Troubleshooting Guide/Common Issues
 
-Below are some of the common known issues with OpenVBX and how to handle them. If the steps below don't help please open a ticket in the [GitHub Issue Tracker](https://github.com/twilio/OpenVBX/issues) or the [GetStatisfaction Forums](http://getstatisfaction.com/openvbx).
+Below are some of the common known issues with OpenVBX and how to handle them. If the steps below don't help please open a ticket in the [GitHub Issue Tracker](https://github.com/twilio/OpenVBX/issues) or the [GetStatisfaction Forums](http://getsatisfaction.com/openvbx).
 
 
 ## Pages not loading after install or cannot complete the install
