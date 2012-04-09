@@ -1,3 +1,8 @@
+## OpenVBX 1.2.7
+
+- remove reference to $30 credit when signing up for a Twilio trial accounts
+
+
 ## OpenVBX 1.2.6
 
 - properly formulate gravatar urls when using https
