@@ -1,4 +1,8 @@
-# Long page load times
+# Troubleshooting Guide/Common Issues
+
+Below are some of the common known issues with OpenVBX and how to handle them. If the steps below don't help please open a ticket in the [GitHub Issue Tracker](https://github.com/twilio/OpenVBX/issues) or the [GetStatisfaction Forums](http://getsatisfaction.com/openvbx).
+
+## Long page load times
 
 Some installs with large amounts of phone numbers may notice long page load times for a couple of reasons.
 
@@ -6,11 +10,6 @@ Some installs with large amounts of phone numbers may notice long page load time
 - A cache storage field in the database not being large enough for phone number lists greater than 300 numbers.
 
 Both of these issues exist up to version 1.2.11 and will be fixed in the next release after that.
-
-# Troubleshooting Guide/Common Issues
-
-Below are some of the common known issues with OpenVBX and how to handle them. If the steps below don't help please open a ticket in the [GitHub Issue Tracker](https://github.com/twilio/OpenVBX/issues) or the [GetStatisfaction Forums](http://getsatisfaction.com/openvbx).
-
 
 ## Pages not loading after install or cannot complete the install
 
