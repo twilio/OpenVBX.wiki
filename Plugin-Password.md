@@ -1,5 +1,5 @@
 # Plugin Password
-Was hosted at: https://github.com/thevinci/Password-VBX
+Was hosted at: github.com/thevinci/Password-VBX - gone now
 
 ## Description
 Add passwords to voice flows.
