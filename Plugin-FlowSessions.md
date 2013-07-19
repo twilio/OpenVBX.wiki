@@ -1,5 +1,5 @@
 # Plugin FlowSessions
-Hosted at: [[https://github.com/thevinci/FlowSessions-VBX]]
+Hosted at: [[https://github.com/thevinci/FlowSessions-VBX---discontinued-]]
 
 ## Description
 Helps keep sessions for flows.
@@ -7,7 +7,7 @@ Helps keep sessions for flows.
 ## How this can be used
 x
 ## Issues, Quirks, and Problems
-x
+Discontinued. Don't use.
 ## Enhancement Ideas and Requests
 x
 ## Open Questions
@@ -16,8 +16,7 @@ x
 ## Closed Questions
 x
 ## Comments, Reviews, and Kudos
-* This plugin is not listed at all on [[OpenVBX.org plugins pages|http://openvbx.org/plugins]]. Can someone at Twilio look at that?
-
+Discontinued. Don't use.
 ## To Do
 x
 ## Author
