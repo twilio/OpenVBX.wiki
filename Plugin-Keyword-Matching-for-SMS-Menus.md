@@ -2,7 +2,7 @@
 Hosted at: [[https://github.com/chadsmith/OpenVBX-Plugin-Match]]
 
 ## Description
-Slightly more advanced keyword matching for SMS menus. Lets you choose which applet to run when a keyword is matched.
+Slightly more advanced keyword matching for SMS menus. Lets you choose which applet to run when a keyword is matched. Use the Match applet to match a single keyword. Use the RegEx applet for more complex matches.
 
 ## How this can be used
 Great when paired with my Subscriptions plugin!
