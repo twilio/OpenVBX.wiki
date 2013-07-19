@@ -15,7 +15,7 @@ x
 ## Closed Questions
 x
 ## Comments, Reviews, and Kudos
-x
+As always, excellent documentation from Chad. Last update 8/8/2012
 ## To Do
 x
 ## Author
