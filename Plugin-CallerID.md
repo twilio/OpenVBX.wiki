@@ -7,8 +7,7 @@ It's like a menu but it acts on the CallerID field instead of user input.
 ## How this can be used
 x
 ## Issues, Quirks, and Problems
-No code, not yet a live plugin.
-
+x
 ## Enhancement Ideas and Requests
 x
 ## Open Questions
@@ -17,9 +16,9 @@ x
 ## Closed Questions
 x
 ## Comments, Reviews, and Kudos
-* This plugin is not listed at all on [[OpenVBX.org plugins pages|http://openvbx.org/plugins]]. That's OK for now since there doesn't seem to be any code.
+This is a fork of [Kevin Morrill's plugin](https://github.com/twilio/OpenVBX/wiki/Plugin-Caller-ID-Routing) but as of now it doesn't look like there were any changes. Unless someone says otherwise, use Kevin's.
 
 ## To Do
 x
-## Author
+## Author / Forked by
 [[https://github.com/andrewwatson]]
