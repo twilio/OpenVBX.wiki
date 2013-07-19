@@ -1,6 +1,5 @@
-# Plugin CallerID Filter
-Hosted at: [[https://github.com/andrewwatson/CallerIDFilter-VBX-Plugin]]
-(*No code is available on source page*)
+# Plugin CallerID
+Hosted at: [[https://github.com/andrewwatson/CallerId-for-OpenVBX]]
 
 ## Description
 It's like a menu but it acts on the CallerID field instead of user input.
