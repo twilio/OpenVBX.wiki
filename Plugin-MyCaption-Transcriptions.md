@@ -1,5 +1,6 @@
 # Plugin MyCaption Transcriptions
-Hosted at: [[http://github.com/andrewwatson/MyCaption-VBX-Plugin]]
+Was hosted at: http://github.com/andrewwatson/MyCaption-VBX-Plugin
+(Page is gone, plugin is no longer available)
 
 ## Description
 Now you can get your voicemails transcribed securely by human operators for a dramatic increase in quality!
@@ -15,7 +16,7 @@ x
 ## Closed Questions
 x
 ## Comments, Reviews, and Kudos
-x
+(Page is gone, plugin is no longer available)
 ## To Do
 x
 ## Author
