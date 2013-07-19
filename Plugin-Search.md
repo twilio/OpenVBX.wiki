@@ -1,5 +1,5 @@
 # Plugin Search
-Hosted at: [[https://github.com/thevinci/Search-VBX]]
+Hosted at: [[https://github.com/thevinci/Search-VBX---discontinued-]]
 
 ## Description
 * Allows you to search your messages.
@@ -8,7 +8,7 @@ Hosted at: [[https://github.com/thevinci/Search-VBX]]
 ## How this can be used
 x
 ## Issues, Quirks, and Problems
-x 
+Note, discontinued by author.
 ## Enhancement Ideas and Requests
 x
 ## Open Questions
@@ -17,8 +17,7 @@ x
 ## Closed Questions
 x
 ## Comments, Reviews, and Kudos
-* No description provided on [[OpenVBX.org plugins page|http://openvbx.org/plugins/?p=6]]. Can someone at Twilio look at that?
-
+x
 ## To Do
 * Make an index table with FULLTEXT support
 
