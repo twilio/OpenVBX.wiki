@@ -15,7 +15,7 @@ x
 ## Closed Questions
 x
 ## Comments, Reviews, and Kudos
-Same as [Andrew Watson's plugin](https://github.com/andrewwatson/CallerId-for-OpenVBX). Looks like Andrew forked form Kevin and then didn't update the code.
+Same as [Andrew Watson's plugin](https://github.com/andrewwatson/CallerId-for-OpenVBX). Looks like Andrew forked form Kevin and then didn't update the code. Since the code is the same and Kevin's is the original, the plugin page for Andrew's fork will refer here. If Andrew does something unique to it, we can separate them again.
 ## To Do
 x
 ## Author
