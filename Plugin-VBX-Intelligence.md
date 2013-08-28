@@ -7,7 +7,7 @@ Framework for real-time display of contextual business intelligence.
 ## How this can be used
 x
 ## Issues, Quirks, and Problems
-x
+Does not work with the latest version of OpenVBX
 ## Enhancement Ideas and Requests
 x
 ## Open Questions
