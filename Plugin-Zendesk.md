@@ -1,8 +1,8 @@
 # Plugin Zendesk
-Hosted at: [[http://github.com/thevinci/Zendesk-VBX]]
+Hosted at: [[https://github.com/stevenyan/Zendesk-VBX]]
 
 ## Description
-Zendesk tickets will automatically create a ticket for incoming calls to OpenVBX.
+Zendesk tickets will automatically create a ticket for incoming voicemails to OpenVBX.
 
 ## How this can be used
 x
