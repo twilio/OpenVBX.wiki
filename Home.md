@@ -24,21 +24,8 @@ The branches are set up with specific purposes in mind:
 - `develop`: Develop is stable code that contains features and/or bug fixes that have not yet been approved for production. Any feature development is merged in to develop for testing and approval before being tagged. You can safely assume that barring anything unexpected happening that the develop branch has good bleeding edge code that won't break your install. Back up your database, though, 'cause it just might run an upgrade routine.
 - `feature/feature-name`: Occasionally a feature branch will show up in GitHub. We use feature branches to do new feature development. Once the feature branches are tested and approved they are merged back in to the develop branch for final testing and the feature branches are then deleted.
 
----
+## Contributing to OpenVBX
 
-# The content below needs curation and most likely contains out of date information
+When working on OpenVBX try to work on the `develop` branch. This is where all work is done before being completed and merged in to master. No work goes directly to master. 
 
-## Past Events
-
-- [[Bug Squash Day 2010|https://github.com/twilio/OpenVBX/wiki/Bug-Squash-Day]]
-
-## Plugins
-
-- [[Plugins]] Main Index page jumps to a separate page for every OpenVBX plugin. Exchange notes with other users and developers. 
-
-## Other pages of interest
-
-- [[How To Do things with OpenVBX|HowTo]] Miscellaneous HowTo tips, may link to other pages.
-- [[Micro-blog]] Information about a Twitter-like micro-blog dedicated to users and developers of OpenVBX and related plugins.
-- [[Links|_pages]] to all pages in this wiki.
-- Developers are encouraged to create their own pages to profile their work. If you are hosting OpenVBX or providing other related services, it can't hurt to create a page for yourself or your business here. It might be a good idea if we create a "Resources" page that links to programmers and value-add vendors who provide installation and development services for OpenVBX. This could become a "go to" place for end-users to find resources.
+To open a pull request against OpenVBX open it from your `develop` branch on to the main `develop` branch. We will end up pulling any requests against master in to a feature branch off of develop before merging the pull request.
