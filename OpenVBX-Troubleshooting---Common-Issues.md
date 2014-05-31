@@ -62,14 +62,17 @@ Unfortunately this is a regression in Version 1.1.x from when the Time Zone pick
 
 Edit `OpenVBX/controllers/messages/inbox.php` and replace lines 276 & 277 with the following:
 
-	$date_recorded = date('Y-M-d\TH:i:s+00:00', strtotime($item->created));
-	$date_updated = date('Y-M-d\TH:i:s+00:00', strtotime($item->updated));
+```php
+$date_recorded = date('Y-M-d\TH:i:s+00:00', strtotime($item->created));
+$date_updated = date('Y-M-d\TH:i:s+00:00', strtotime($item->updated));
+```
 
 And then in `OpenVBX/controllers/details.php` replace lines 343 & 344 with:
 
-	'received_time' => date('Y-M-d\TH:i:s+00:00', strtotime($message->created)),
-	'last_updated' => date('Y-M-d\TH:i:s+00:00', strtotime($message->updated)),
-
+```php
+'received_time' => date('Y-M-d\TH:i:s+00:00', strtotime($message->created)),
+'last_updated' => date('Y-M-d\TH:i:s+00:00', strtotime($message->updated)),
+```
 This will get the times correctly normalized to your time zone. This is based on you running the latest code, 1.1.3, so previous versions may have the above code on different line numbers.
 
 
@@ -90,17 +93,18 @@ This can happen if the Server is not populating some necessary variables needed 
 
 If you're seeing this (or not seeing, as it happens) add this code to the bottom of `assets/min/config.php`:
 
+```php
+/**
+ * OpenVBX specific config to load nicely from a subdirectory
+ * Should help almost all hosts be compliant with our special layout
+ */
 
-	/**
-	 * OpenVBX specific config to load nicely from a subdirectory
-	 * Should help almost all hosts be compliant with our special layout
-	 */
- 
-	// Set the document root to be the path of the "site root"
-	$min_documentRoot = substr(__FILE__, 0, -15);
+// Set the document root to be the path of the "site root"
+$min_documentRoot = substr(__FILE__, 0, -15);
 
-	// Set $sitePrefix to the path of the site from the webserver's real docroot
-	list($sitePrefix) = explode('/min/index.php', $_SERVER['SCRIPT_NAME'], 2);
+// Set $sitePrefix to the path of the site from the webserver's real docroot
+list($sitePrefix) = explode('/min/index.php', $_SERVER['SCRIPT_NAME'], 2);
 
-	// Prepend $sitePrefix to the rewritten URIs in CSS files
-	$min_symlinks['//' . ltrim($sitePrefix, '/')] = $min_documentRoot;
+// Prepend $sitePrefix to the rewritten URIs in CSS files
+$min_symlinks['//' . ltrim($sitePrefix, '/')] = $min_documentRoot;
+```
