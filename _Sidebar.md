@@ -11,7 +11,7 @@
 
 **[Plugins](Plugins)**
 
-**[How Tos](HowTo)**
+**How Tos**
 - [Move an OpenVBX Install](Moving-an-OpenVBX-Install)
 - [How To add jQueryUI to a Plugin Page](How-To-add-jQueryUI-to-a-Plugin-Page)
 
