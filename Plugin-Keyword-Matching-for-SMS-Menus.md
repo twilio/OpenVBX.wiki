@@ -18,6 +18,8 @@ x
 ## Comments, Reviews, and Kudos
 This plugin is listed twice at the [[OpenVBX Plugins page|http://openvbx.org/plugins/?p=4]]. Can someone at Twilio fix that?
 
+This plugin does not appear to work anymore.
+
 ## To Do
 x
 ## Author
