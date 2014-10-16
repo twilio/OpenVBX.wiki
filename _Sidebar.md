@@ -3,10 +3,10 @@
 - **[Plugins](Plugins)**  
 - **Changelogs**  
   - [OpenVBX Release 0.8.5](OpenVBX-Release-0.85)
-  - [OpenVBX Release 0.8.5](OpenVBX-Release-0.90)
-  - [OpenVBX Release 0.8.5](OpenVBX-Release-1.0)
-  - [OpenVBX Release 0.8.5](OpenVBX-Release-1.1)
-  - [OpenVBX Release 0.8.5](OpenVBX-Release-1.2)
+  - [OpenVBX Release 0.9.0](OpenVBX-Release-0.90)
+  - [OpenVBX Release 1.0.0](OpenVBX-Release-1.0)
+  - [OpenVBX Release 1.1.0](OpenVBX-Release-1.1)
+  - [OpenVBX Release 1.2.0](OpenVBX-Release-1.2)
 - **How Tos**  
   - [Move an OpenVBX Install](Moving-an-OpenVBX-Install)
   - [How To add jQueryUI to a Plugin Page](How-To-add-jQueryUI-to-a-Plugin-Page)
