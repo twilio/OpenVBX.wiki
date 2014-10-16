@@ -42,6 +42,7 @@ These pages are for plugin developers as well as users, and everyone is encourag
 * [[Plugin Outbound Flows]] Lets you call out with a flow or send messages to someone else from a flow.
 * [[Plugin Password]] Add passwords to voice flows.
 * [[Plugin Polls]] Allows for phone and text message polling.
+* [[Plugin Recording]] A Plugin for OpenVBX that adds Recording features.
 * [[Plugin Restart]] Redirects back to the beginning of a call or SMS flow.
 * [[Plugin Scheduling]] Single scheduling applet for OpenVBX - Allows flow to perform different applets based on time of day and day of week. 
 * [[Plugin Search]] Allows you to search your messages.
