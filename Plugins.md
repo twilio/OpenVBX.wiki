@@ -47,6 +47,7 @@ These pages are for plugin developers as well as users, and everyone is encourag
 * [[Plugin Scheduling]] Single scheduling applet for OpenVBX - Allows flow to perform different applets based on time of day and day of week. 
 * [[Plugin Search]] Allows you to search your messages.
 * [[Plugin SimultaneousDial]] Adds a "Simultaneous Dial" applet. This works exactly like the built-in Dial applet (as of this writing), except that group dialing is performed with all members being dialed simultaneously. The first person to pick up "wins" the call.
+* [[Plugin SMS Conversation]] Groups sms messages into a conversation/instant message type flow.
 * [[Plugin Subscriptions]] OpenVBX Subscriptions plugin adds text message marketing and auto-dialing to OpenVBX. Create opt-in subscription lists to send text updates or automated phone calls using any OpenVBX flow.
 * [[Plugin Transfer]] An applet plugin for OpenVBX that continues the flow by starting another flow or redirecting to the URL of another Twilio app.
 * [[Plugin Twitter]] Say or reply with the most recent tweet of the specified user.
